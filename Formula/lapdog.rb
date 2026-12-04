@@ -15,9 +15,9 @@ class Lapdog < Formula
   head "https://github.com/DataDog/dd-apm-test-agent.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/DataDog/homebrew-lapdog/releases/download/lapdog-215d5b1476d83cada2d9e829c28440e78850d947"
-    sha256 cellar: :any, arm64_sequoia: "c98547f90e089544048dd9de2a507eccdd8d34f07e0b108dc220fd5f64ef9774"
-    sha256 cellar: :any, x86_64_linux:  "76bc47387841f50fa737d824ac01b78f4d13d4d9419a25f8475e7ff754bc1918"
+    root_url "https://github.com/DataDog/homebrew-lapdog/releases/download/lapdog-db4b9d5d4e4026098586b2c062de637725644aab"
+    sha256 cellar: :any, arm64_sequoia: "e554f274e29b785e89e407e140a0e1704f1fbc4587a24474bbaa4474419577a9"
+    sha256 cellar: :any, x86_64_linux:  "9816c9689522617f6e0edc28f03c88570cb403fd96a73070068036da0d86cd30"
   end
 
   depends_on "expat"
